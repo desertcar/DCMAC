@@ -1,0 +1,1317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b2b">
+<meta name="description" content="Desert Car Mechanical Auto Center, Al Ain UAE. Mechanical repair, car AC, diagnostics and vehicle maintenance.">
+<title>Desert Car | Mechanical Auto Center Al Ain</title>
+
+<style>
+:root {
+  --navy:#101b2b;
+  --navy2:#1c3048;
+  --orange:#f36c35;
+  --gold:#ffb84d;
+  --cream:#fbf8f3;
+  --white:#ffffff;
+  --ink:#182333;
+  --muted:#687487;
+  --teal:#168b86;
+  --radius:20px;
+  --shadow:0 15px 45px rgba(16,27,43,.12);
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:85px;
+}
+
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--ink);
+  background:white;
+  line-height:1.65;
+}
+
+a {text-decoration:none;color:inherit}
+img {width:100%;height:100%;object-fit:cover;display:block}
+button,input,select,textarea {font:inherit}
+
+.container {
+  width:min(1160px,calc(100% - 40px));
+  margin:auto;
+}
+
+header {
+  position:fixed;
+  top:0;
+  width:100%;
+  z-index:100;
+  background:rgba(16,27,43,.96);
+  backdrop-filter:blur(12px);
+  color:white;
+  border-bottom:1px solid #ffffff20;
+}
+
+.nav {
+  height:78px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+.logo {
+  font-size:21px;
+  font-weight:900;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  line-height:1.2;
+}
+
+.logo-icon {
+  width:43px;
+  height:43px;
+  display:grid;
+  place-items:center;
+  border-radius:13px;
+  background:linear-gradient(135deg,var(--orange),var(--gold));
+  color:var(--navy);
+  font-size:24px;
+}
+
+.logo b {color:var(--gold)}
+
+.logo small {
+  display:block;
+  font-size:9px;
+  letter-spacing:2px;
+  color:#bdc8d5;
+  margin-top:4px;
+}
+
+.nav-links {
+  display:flex;
+  gap:23px;
+  align-items:center;
+  font-size:14px;
+  font-weight:bold;
+}
+
+.nav-links a:hover {color:var(--gold)}
+
+.btn {
+  display:inline-block;
+  background:var(--orange);
+  color:white;
+  padding:13px 22px;
+  border-radius:10px;
+  font-weight:bold;
+  border:0;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.btn:hover {
+  background:#dc5525;
+  transform:translateY(-2px);
+}
+
+.menu-btn {
+  display:none;
+  background:none;
+  color:white;
+  border:0;
+  font-size:27px;
+  cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height:750px;
+  height:94vh;
+  max-height:900px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  color:white;
+  background:#152337;
+  overflow:hidden;
+}
+
+.hero:before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+  linear-gradient(90deg,#101b2bea,#101b2ba8,#101b2b35),
+  url("https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=2000&q=85")
+  center/cover;
+}
+
+.hero-content {
+  position:relative;
+  z-index:2;
+  max-width:760px;
+  padding-top:80px;
+}
+
+.eyebrow {
+  color:var(--gold);
+  font-size:13px;
+  font-weight:bold;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  margin-bottom:20px;
+}
+
+.hero h1 {
+  font-size:clamp(48px,7vw,88px);
+  line-height:1;
+  margin-bottom:25px;
+  letter-spacing:-3px;
+}
+
+.hero h1 span {color:var(--gold)}
+
+.hero p {
+  font-size:18px;
+  color:#e0e6ed;
+  max-width:600px;
+  margin-bottom:30px;
+}
+
+.hero-actions {
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+}
+
+.btn-outline {
+  display:inline-block;
+  padding:12px 22px;
+  border:1px solid white;
+  border-radius:10px;
+  font-weight:bold;
+}
+
+.btn-outline:hover {background:#ffffff20}
+
+.hero-info {
+  display:flex;
+  gap:30px;
+  margin-top:45px;
+  flex-wrap:wrap;
+  color:#d5dce5;
+  font-size:13px;
+}
+
+.hero-info strong {
+  display:block;
+  color:white;
+  font-size:16px;
+}
+
+/* TRUST BAR */
+
+.trust {
+  position:relative;
+  margin-top:-35px;
+  z-index:3;
+}
+
+.trust-grid {
+  background:white;
+  border-radius:18px;
+  box-shadow:var(--shadow);
+  padding:24px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+}
+
+.trust-item {
+  display:flex;
+  align-items:center;
+  gap:13px;
+  padding:8px 15px;
+  border-right:1px solid #eee;
+}
+
+.trust-item:last-child {border:0}
+
+.trust-icon {
+  width:45px;
+  height:45px;
+  display:grid;
+  place-items:center;
+  border-radius:13px;
+  background:#fff0e8;
+  font-size:22px;
+}
+
+.trust-item strong {display:block;font-size:14px}
+.trust-item small {color:var(--muted);font-size:12px}
+
+/* SECTIONS */
+
+section.section {padding:90px 0}
+
+.section-heading {
+  max-width:720px;
+  margin:0 auto 45px;
+  text-align:center;
+}
+
+.kicker {
+  color:var(--orange);
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  margin-bottom:12px;
+}
+
+.section-heading h2 {
+  font-size:clamp(30px,4vw,46px);
+  line-height:1.15;
+  letter-spacing:-1.5px;
+}
+
+.section-heading p {
+  color:var(--muted);
+  margin-top:15px;
+}
+
+/* SERVICES */
+
+.services {background:var(--cream)}
+
+.service-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.service-card {
+  background:white;
+  border-radius:var(--radius);
+  overflow:hidden;
+  border:1px solid #f0ece5;
+  box-shadow:0 7px 25px #00000008;
+  transition:.3s;
+}
+
+.service-card:hover {
+  transform:translateY(-7px);
+  box-shadow:var(--shadow);
+}
+
+.service-image {
+  height:205px;
+  position:relative;
+}
+
+.service-image img {transition:.4s}
+.service-card:hover .service-image img {transform:scale(1.05)}
+
+.service-tag {
+  position:absolute;
+  bottom:13px;
+  left:14px;
+  background:white;
+  padding:5px 12px;
+  border-radius:30px;
+  font-size:11px;
+  font-weight:900;
+}
+
+.service-content {padding:22px}
+
+.service-content h3 {
+  font-size:19px;
+  margin-bottom:9px;
+}
+
+.service-content p {
+  color:var(--muted);
+  font-size:14px;
+}
+
+.service-content a {
+  display:inline-block;
+  color:var(--teal);
+  font-weight:bold;
+  font-size:13px;
+  margin-top:14px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center;
+}
+
+.about-image {
+  height:460px;
+  border-radius:25px;
+  overflow:hidden;
+}
+
+.about-copy h2 {
+  font-size:clamp(30px,4vw,44px);
+  line-height:1.15;
+}
+
+.about-copy p {
+  color:var(--muted);
+  margin-top:17px;
+}
+
+.check-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+  margin:25px 0;
+  font-weight:bold;
+  font-size:14px;
+}
+
+.check-grid span {
+  color:var(--teal);
+  margin-right:8px;
+}
+
+/* BRANDS */
+
+.brands {
+  background:var(--navy);
+  color:white;
+}
+
+.brand-grid {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+}
+
+.brand {
+  min-width:125px;
+  padding:14px 17px;
+  text-align:center;
+  border:1px solid #ffffff35;
+  background:#ffffff0b;
+  border-radius:12px;
+  font-weight:900;
+  font-size:14px;
+  transition:.2s;
+}
+
+.brand:hover {
+  background:var(--orange);
+  border-color:var(--orange);
+}
+
+.brand-note {
+  text-align:center;
+  color:#bdc8d5;
+  font-size:12px;
+  margin:25px auto 0;
+  max-width:750px;
+}
+
+/* PROCESS */
+
+.process-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.process-card {
+  padding:25px;
+  border:1px solid #eee;
+  border-radius:17px;
+}
+
+.process-number {
+  width:42px;
+  height:42px;
+  background:#fff0e8;
+  color:var(--orange);
+  display:grid;
+  place-items:center;
+  border-radius:12px;
+  font-weight:900;
+  margin-bottom:16px;
+}
+
+.process-card h3 {font-size:17px;margin-bottom:8px}
+.process-card p {font-size:13px;color:var(--muted)}
+
+/* LOCATION */
+
+.location {background:#edf5f3}
+
+.location-grid {
+  display:grid;
+  grid-template-columns:.85fr 1.25fr;
+  gap:25px;
+}
+
+.location-info {
+  background:var(--navy);
+  color:white;
+  padding:32px;
+  border-radius:20px;
+}
+
+.location-info h2 {font-size:32px;line-height:1.2}
+.location-info p {color:#c5d0dc;margin:15px 0 25px}
+
+.address {
+  padding:17px 0;
+  border-top:1px solid #ffffff30;
+}
+
+.address strong {display:block}
+.address small {color:#c5d0dc}
+
+.map {
+  width:100%;
+  min-height:430px;
+  border:0;
+  border-radius:20px;
+  box-shadow:var(--shadow);
+}
+
+/* FAQ */
+
+.faq-list {
+  max-width:850px;
+  margin:auto;
+  display:grid;
+  gap:12px;
+}
+
+details {
+  border:1px solid #eee;
+  border-radius:13px;
+  padding:17px 20px;
+}
+
+summary {
+  cursor:pointer;
+  font-weight:bold;
+}
+
+details p {
+  color:var(--muted);
+  margin-top:12px;
+  font-size:14px;
+}
+
+/* CONTACT */
+
+.contact {
+  background:linear-gradient(120deg,#142337,#263e53);
+  color:white;
+}
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:.9fr 1.1fr;
+  gap:45px;
+  align-items:center;
+}
+
+.contact-copy h2 {
+  font-size:clamp(35px,4vw,55px);
+  line-height:1.1;
+}
+
+.contact-copy p {
+  color:#c7d0dc;
+  margin:20px 0;
+}
+
+.contact-points {
+  display:grid;
+  gap:12px;
+  font-weight:bold;
+}
+
+.contact-points span {color:var(--gold)}
+
+.form-box {
+  background:white;
+  color:var(--ink);
+  border-radius:22px;
+  padding:30px;
+}
+
+.form-box h3 {font-size:23px}
+.form-box>p {color:var(--muted);font-size:13px;margin:5px 0 20px}
+
+.form-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+}
+
+.field {
+  display:grid;
+  gap:6px;
+  margin-bottom:12px;
+}
+
+.field.full {grid-column:1/-1}
+
+.field label {
+  font-size:13px;
+  font-weight:bold;
+}
+
+.field input,.field select,.field textarea {
+  width:100%;
+  padding:12px;
+  border:1px solid #ddd;
+  border-radius:9px;
+  outline:none;
+}
+
+.field input:focus,.field select:focus,.field textarea:focus {
+  border-color:var(--teal);
+}
+
+.field textarea {
+  min-height:85px;
+  resize:vertical;
+}
+
+.form-box button {width:100%}
+
+footer {
+  background:#09121e;
+  color:#bbc5d0;
+  padding:35px 0;
+  text-align:center;
+}
+
+footer strong {color:white}
+
+@media(max-width:900px) {
+  .nav-links {gap:12px;font-size:12px}
+  .trust-grid {grid-template-columns:1fr 1fr}
+  .service-grid {grid-template-columns:1fr 1fr}
+  .process-grid {grid-template-columns:1fr 1fr}
+  .about-grid {gap:30px}
+  .location-grid,.contact-grid {grid-template-columns:1fr}
+}
+
+@media(max-width:650px) {
+  .container {width:calc(100% - 28px)}
+  .nav {height:68px}
+  .menu-btn {display:block}
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:68px;
+    left:0;
+    right:0;
+    background:var(--navy);
+    padding:20px;
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .nav-links.open {display:flex}
+  .nav>.btn {display:none}
+  .hero {min-height:680px}
+  .hero h1 {font-size:53px}
+  .hero p {font-size:15px}
+  section.section {padding:65px 0}
+  .trust-grid {padding:12px}
+  .trust-item {padding:7px 4px;border:0}
+  .trust-item strong {font-size:12px}
+  .trust-item small {font-size:10px}
+  .trust-icon {width:38px;height:38px}
+  .service-grid {grid-template-columns:1fr}
+  .service-image {height:220px}
+  .about-grid {grid-template-columns:1fr}
+  .about-image {height:320px}
+  .check-grid {grid-template-columns:1fr 1fr}
+  .process-grid {grid-template-columns:1fr 1fr}
+  .map {min-height:330px}
+  .form-grid {grid-template-columns:1fr}
+  .field.full {grid-column:auto}
+  .form-box {padding:22px 17px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container nav">
+
+<a href="#home" class="logo">
+  <span class="logo-icon">⚙</span>
+  <span>DESERT <b>CAR</b>
+    <small>MECHANICAL AUTO CENTER</small>
+  </span>
+</a>
+
+<button class="menu-btn" id="menuBtn">☰</button>
+
+<nav class="nav-links" id="navLinks">
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#brands">Car Brands</a>
+  <a href="#about">About Us</a>
+  <a href="#location">Location</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<a href="#contact" class="btn">Request a Quote ↗</a>
+
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<div class="eyebrow">YOUR TRUSTED AUTOMOTIVE WORKSHOP · AL AIN</div>
+
+<h1>
+KEEP YOUR CAR<br>
+RUNNING <span>AT ITS BEST.</span>
+</h1>
+
+<p>
+From everyday maintenance to mechanical troubleshooting,
+we help make your vehicle care experience easier.
+Tell us what your car needs and speak with our team.
+</p>
+
+<div class="hero-actions">
+<a href="#services" class="btn">Explore Our Services →</a>
+<a href="#location" class="btn-outline">Find Our Workshop</a>
+</div>
+
+<div class="hero-info">
+<div><strong>🔧 Mechanical Care</strong>Repair and maintenance</div>
+<div><strong>🚘 Multiple Brands</strong>Ask about your vehicle</div>
+<div><strong>📍 Al Ain Sanaiya</strong>Near Lulu Exchange</div>
+</div>
+
+</div>
+</section>
+
+<!-- TRUST -->
+
+<div class="container trust">
+<div class="trust-grid">
+
+<div class="trust-item">
+<div class="trust-icon">🧰</div>
+<div><strong>Mechanical Care</strong><small>Vehicle maintenance</small></div>
+</div>
+
+<div class="trust-item">
+<div class="trust-icon">🔍</div>
+<div><strong>Vehicle Inspection</strong><small>Identify concerns</small></div>
+</div>
+
+<div class="trust-item">
+<div class="trust-icon">🚗</div>
+<div><strong>Multiple Brands</strong><small>Various car makes</small></div>
+</div>
+
+<div class="trust-item">
+<div class="trust-icon">📍</div>
+<div><strong>Al Ain Location</strong><small>Al Ain Sanaiya</small></div>
+</div>
+
+</div>
+</div>
+
+<!-- SERVICES -->
+
+<section class="section services" id="services">
+<div class="container">
+
+<div class="section-heading">
+<div class="kicker">OUR AUTOMOTIVE SERVICES</div>
+<h2>Everything Your Car Needs. In One Place.</h2>
+<p>
+Explore our mechanical and vehicle maintenance services.
+Contact us to confirm availability for your car model.
+</p>
+</div>
+
+<div class="service-grid">
+
+<div class="service-card">
+<div class="service-image">
+<img loading="lazy" src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85" alt="Engine repair">
+<span class="service-tag">ENGINE CARE</span>
+</div>
+<div class="service-content">
+<h3>Engine Repair & Inspection</h3>
+<p>Engine noise, overheating, warning lights or performance concerns? Ask for a vehicle inspection.</p>
+<a href="#contact">Enquire about engine repair →</a>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image">
+<img loading="lazy" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85" alt="Computer diagnostics">
+<span class="service-tag">DIAGNOSTICS</span>
+</div>
+<div class="service-content">
+<h3>Computer Diagnostics</h3>
+<p>Dashboard warning lights and electronic faults? Ask about vehicle scanning and diagnostics.</p>
+<a href="#contact">Enquire about diagnostics →</a>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image">
+<img loading="lazy" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85" alt="Brake inspection">
+<span class="service-tag">BRAKE SAFETY</span>
+</div>
+<div class="service-content">
+<h3>Brake Service</h3>
+<p>Brake noise, vibration or unusual pedal feel? Ask for a brake system inspection.</p>
+<a href="#contact">Enquire about brakes →</a>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image">
+<img loading="lazy" src="https://images.unsplash.com/photo-1599256872237-5dcc0fbe9668?auto=format&fit=crop&w=900&q=85" alt="Suspension repair">
+<span class="service-tag">SUSPENSION</span>
+</div>
+<div class="service-content">
+<h3>Suspension & Steering</h3>
+<p>Unusual sounds, steering concerns or a bumpy ride? Ask about suspension checks.</p>
+<a href="#contact">Enquire about suspension →</a>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image">
+<img loading="lazy" src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=85" alt="Car AC maintenance">
+<span class="service-tag">UAE SUMMER COMFORT</span>
+</div>
+<div class="service-content">
+<h3>Car AC Service</h3>
+<p>Weak cooling or unpleasant AC smell? Ask about AC inspection and cooling concerns.</p>
+<a href="#contact">Enquire about car AC →</a>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image">
+<img loading="lazy" src="https://images.unsplash.com/photo-1632823471565-1ecdf5c6c4b2?auto=format&fit=crop&w=900&q=85" alt="Oil maintenance">
+<span class="service-tag">PERIODIC SERVICE</span>
+</div>
+<div class="service-content">
+<h3>Oil & Filter Change</h3>
+<p>Routine oil changes, filter replacement and maintenance based on your vehicle requirements.</p>
+<a href="#contact">Enquire about oil service →</a>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image">
+<img loading="lazy" src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=900&q=85" alt="Car battery service">
+<span class="service-tag">ELECTRICAL</span>
+</div>
+<div class="service-content">
+<h3>Battery & Electrical</h3>
+<p>Starting problems, dim lights or electrical concerns? Ask about battery and electrical checks.</p>
+<a href="#contact">Enquire about electrical →</a>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image">
+<img loading="lazy" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=900&q=85" alt="Tyre service">
+<span class="service-tag">TYRES & WHEELS</span>
+</div>
+<div class="service-content">
+<h3>Tyres & Wheel Checks</h3>
+<p>Ask about tyre condition, puncture repairs, balancing and alignment-related concerns.</p>
+<a href="#contact">Enquire about tyres →</a>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image">
+<img loading="lazy" src="https://images.unsplash.com/photo-1613214150384-5c7f4e5c3a2f?auto=format&fit=crop&w=900&q=85" alt="Vehicle inspection">
+<span class="service-tag">GENERAL CHECK-UP</span>
+</div>
+<div class="service-content">
+<h3>General Vehicle Inspection</h3>
+<p>Planning a long journey? Ask about checking important vehicle systems before your trip.</p>
+<a href="#contact">Enquire about inspection →</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+<div class="container about-grid">
+
+<div class="about-image">
+<img loading="lazy" src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1100&q=85" alt="Professional automotive workshop">
+</div>
+
+<div class="about-copy">
+
+<div class="kicker">ABOUT DESERT CAR</div>
+
+<h2>Car Care Made Simple. Service You Can Understand.</h2>
+
+<p>
+Desert Car Mechanical Auto Center Sole Proprietorship L.L.C
+welcomes customers looking for vehicle repair and maintenance
+in Al Ain.
+</p>
+
+<p>
+Our customer-focused approach is simple: understand your concern,
+inspect the vehicle, explain the findings and discuss the estimated
+repair cost before proceeding.
+</p>
+
+<div class="check-grid">
+<div><span>✓</span>Understand your concern</div>
+<div><span>✓</span>Explain the issue</div>
+<div><span>✓</span>Discuss the estimate</div>
+<div><span>✓</span>Keep you informed</div>
+</div>
+
+<a href="#contact" class="btn">Contact Our Workshop →</a>
+
+</div>
+</div>
+</section>
+
+<!-- CAR BRANDS -->
+
+<section class="section brands" id="brands">
+<div class="container">
+
+<div class="section-heading">
+<div class="kicker" style="color:#ffb84d">MULTI-BRAND VEHICLE ENQUIRIES</div>
+<h2>What Car Do You Drive?</h2>
+<p style="color:#bdc8d5">
+Share your car make, model and year.
+Contact our team to confirm service availability.
+</p>
+</div>
+
+<div class="brand-grid">
+<div class="brand">TOYOTA</div>
+<div class="brand">NISSAN</div>
+<div class="brand">LEXUS</div>
+<div class="brand">MITSUBISHI</div>
+<div class="brand">HONDA</div>
+<div class="brand">HYUNDAI</div>
+<div class="brand">KIA</div>
+<div class="brand">SUZUKI</div>
+<div class="brand">MAZDA</div>
+<div class="brand">ISUZU</div>
+<div class="brand">INFINITI</div>
+<div class="brand">BMW</div>
+<div class="brand">MERCEDES-BENZ</div>
+<div class="brand">AUDI</div>
+<div class="brand">VOLKSWAGEN</div>
+<div class="brand">PORSCHE</div>
+<div class="brand">FORD</div>
+<div class="brand">CHEVROLET</div>
+<div class="brand">GMC</div>
+<div class="brand">JEEP</div>
+<div class="brand">DODGE</div>
+<div class="brand">LAND ROVER</div>
+<div class="brand">JAGUAR</div>
+<div class="brand">RENAULT</div>
+<div class="brand">PEUGEOT</div>
+<div class="brand">VOLVO</div>
+<div class="brand">CHANGAN</div>
+<div class="brand">MG</div>
+<div class="brand">GEELY</div>
+<div class="brand">BYD</div>
+</div>
+
+<p class="brand-note">
+Brand names are displayed for customer convenience only.
+They do not indicate manufacturer authorisation or dealership affiliation.
+Please confirm vehicle compatibility and parts availability with the workshop.
+</p>
+
+</div>
+</section>
+
+<!-- CUSTOMER PROCESS -->
+
+<section class="section">
+<div class="container">
+
+<div class="section-heading">
+<div class="kicker">OUR CUSTOMER APPROACH</div>
+<h2>Four Simple Steps to Better Car Care.</h2>
+<p>We believe customers should understand what is happening with their vehicles.</p>
+</div>
+
+<div class="process-grid">
+
+<div class="process-card">
+<div class="process-number">01</div>
+<h3>Tell Us the Problem</h3>
+<p>Explain the noise, warning light or problem you have noticed.</p>
+</div>
+
+<div class="process-card">
+<div class="process-number">02</div>
+<h3>Vehicle Inspection</h3>
+<p>Discuss the vehicle inspection and the findings with our team.</p>
+</div>
+
+<div class="process-card">
+<div class="process-number">03</div>
+<h3>Review the Estimate</h3>
+<p>Understand the recommended work, parts and expected costs.</p>
+</div>
+
+<div class="process-card">
+<div class="process-number">04</div>
+<h3>Approve the Repair</h3>
+<p>Proceed after understanding and approving the proposed work.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- LOCATION -->
+
+<section class="section location" id="location">
+<div class="container">
+
+<div class="section-heading">
+<div class="kicker">VISIT OUR WORKSHOP</div>
+<h2>Find Desert Car in Al Ain.</h2>
+<p>Located in Al Ain Sanaiya, near Lulu Exchange.</p>
+</div>
+
+<div class="location-grid">
+
+<div class="location-info">
+
+<h2>Come Visit Us.</h2>
+
+<p>
+We welcome customers from Al Ain and surrounding UAE areas.
+Use Google Maps to plan your visit.
+</p>
+
+<div class="address">
+<strong>📍 Business Name</strong>
+<small>
+Desert Car Mechanical Auto Center<br>
+Sole Proprietorship L.L.C
+</small>
+</div>
+
+<div class="address">
+<strong>🏢 Address</strong>
+<small>
+Building No. 3<br>
+Ad Diman 6th Street<br>
+Al Ain Sanaiya<br>
+Near Lulu Exchange<br>
+Abu Dhabi, UAE
+</small>
+</div>
+
+<a class="btn"
+target="_blank"
+rel="noopener"
+href="https://www.google.com/maps/search/?api=1&query=Building+3+Ad+Diman+6th+Street+Al+Ain+Sanaiya+near+Lulu+Exchange+UAE">
+Get Google Maps Directions ↗
+</a>
+
+</div>
+
+<iframe
+class="map"
+title="Desert Car workshop location search in Al Ain"
+loading="lazy"
+src="https://maps.google.com/maps?q=Building%203%2C%20Ad%20Diman%206th%20Street%2C%20Al%20Ain%20Sanaiya%2C%20near%20Lulu%20Exchange%2C%20UAE&z=15&output=embed"
+referrerpolicy="no-referrer-when-downgrade"
+allowfullscreen>
+</iframe>
+
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+
+<section class="section">
+<div class="container">
+
+<div class="section-heading">
+<div class="kicker">CUSTOMER INFORMATION</div>
+<h2>Frequently Asked Questions</h2>
+</div>
+
+<div class="faq-list">
+
+<details>
+<summary>Which car brands do you support?</summary>
+<p>
+Contact our team with your vehicle make, model and year.
+We can confirm whether your requested service is available.
+</p>
+</details>
+
+<details>
+<summary>Can I request an estimate before repair?</summary>
+<p>
+You can request an inspection and an estimate.
+Discuss the proposed work and costs before authorising repairs.
+</p>
+</details>
+
+<details>
+<summary>Can I enquire about car AC problems?</summary>
+<p>
+Yes. Contact us about weak cooling, unusual smells or other AC concerns.
+Confirm the available service with the workshop.
+</p>
+</details>
+
+<details>
+<summary>Where is your workshop located?</summary>
+<p>
+Building No. 3, Ad Diman 6th Street, Al Ain Sanaiya,
+near Lulu Exchange, UAE.
+</p>
+</details>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section contact" id="contact">
+<div class="container contact-grid">
+
+<div class="contact-copy">
+
+<div class="kicker" style="color:#ffb84d">
+GET IN TOUCH
+</div>
+
+<h2>Let's Take Care of Your Car.</h2>
+
+<p>
+Tell us about your vehicle and what service you need.
+Our workshop team can discuss the next steps with you.
+</p>
+
+<div class="contact-points">
+<div><span>✦</span> Vehicle repair enquiries</div>
+<div><span>✦</span> Maintenance enquiries</div>
+<div><span>✦</span> Car AC and diagnostics</div>
+<div><span>✦</span> Al Ain Sanaiya location</div>
+</div>
+
+</div>
+
+<div class="form-box">
+
+<h3>Request a Service Enquiry</h3>
+<p>Enter your vehicle details below.</p>
+
+<form id="enquiryForm">
+
+<div class="form-grid">
+
+<div class="field">
+<label>Your Name</label>
+<input name="customer" required placeholder="Full name">
+</div>
+
+<div class="field">
+<label>Mobile / WhatsApp</label>
+<input name="mobile" type="tel" required placeholder="+971...">
+</div>
+
+<div class="field">
+<label>Car Brand</label>
+<input name="brand" required placeholder="Toyota, Nissan...">
+</div>
+
+<div class="field">
+<label>Car Model & Year</label>
+<input name="model" placeholder="Camry 2022">
+</div>
+
+<div class="field full">
+<label>Required Service</label>
+<select name="service">
+<option>Engine / Mechanical Repair</option>
+<option>Computer Diagnostics</option>
+<option>Brake Service</option>
+<option>Suspension / Steering</option>
+<option>Car AC Service</option>
+<option>Oil / Periodic Maintenance</option>
+<option>Battery / Electrical</option>
+<option>Tyres / Wheels</option>
+<option>General Vehicle Inspection</option>
+<option>Not Sure - Need Advice</option>
+</select>
+</div>
+
+<div class="field full">
+<label>Describe Your Problem</label>
+<textarea name="message"
+placeholder="Describe your vehicle problem..."></textarea>
+</div>
+
+</div>
+
+<button class="btn" type="submit">
+Send Enquiry via WhatsApp →
+</button>
+
+</form>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container">
+
+<strong>DESERT CAR MECHANICAL AUTO CENTER</strong>
+
+<p>
+Desert Car Mechanical Auto Center Sole Proprietorship L.L.C
+</p>
+
+<p>
+Building No. 3, Ad Diman 6th Street,
+Al Ain Sanaiya, Near Lulu Exchange, UAE.
+</p>
+
+<p style="margin-top:15px;font-size:12px">
+© <span id="year"></span> Desert Car. All Rights Reserved.
+</p>
+
+</div>
+</footer>
+
+<script>
+/* MOBILE MENU */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+  navLinks.classList.toggle("open");
+});
+
+navLinks.querySelectorAll("a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    navLinks.classList.remove("open");
+  });
+});
+
+/* CURRENT YEAR */
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+/*
+  IMPORTANT:
+  Replace the number below with the workshop's
+  WhatsApp number in international format.
+  Example: 971501234567
+*/
+
+const WHATSAPP_NUMBER = "971XXXXXXXXX";
+
+/* WHATSAPP ENQUIRY */
+
+document.getElementById("enquiryForm")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const form = new FormData(this);
+
+  const message = `
+DESERT CAR - SERVICE ENQUIRY
+
+Customer: ${form.get("customer")}
+Mobile: ${form.get("mobile")}
+
+Car Brand: ${form.get("brand")}
+Model / Year: ${form.get("model")}
+
+Required Service: ${form.get("service")}
+
+Problem Description:
+${form.get("message")}
+
+Workshop:
+Building No. 3, Ad Diman 6th Street,
+Al Ain Sanaiya, Near Lulu Exchange, UAE.
+`;
+
+  if (!/^971\d{9}$/.test(WHATSAPP_NUMBER)) {
+    alert("Please configure the workshop WhatsApp number in the website JavaScript before using this form.");
+    return;
+  }
+
+  const url =
+    "https://wa.me/" + WHATSAPP_NUMBER +
+    "?text=" + encodeURIComponent(message);
+
+  window.open(url, "_blank");
+
+});
+</script>
+
+</body>
+</html>
